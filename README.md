@@ -29,7 +29,7 @@ Repositori ini berisi kumpulan laporan praktikum mata kuliah **Workshop DevOps**
 | **5** | PostgreSQL, pgAdmin, Volume, Backup, dan Restore *(Kelompok 6)* | [Bab 5](./laporan_praktikum_devops_bab_5.md) | [PDF Bab 5](./LAPORAN-PDF/Laporan_PrakDevOps_Bab5_3126640006_NoorindriaMN.pdf) |
 | **6** | Centralized Logging Aplikasi PMB dengan Fluent Bit & PostgreSQL | [Bab 6](./laporan_praktikum_devops_bab_6.md) | [PDF Bab 6](./LAPORAN-PDF/Laporan_PrakDevOps_Bab6_3126640006_NoorindriaMN.pdf) |
 | **7** | Monitoring Resource: Prometheus, cAdvisor, Node Exporter, & Grafana | [Bab 7](./laporan_praktikum_devops_bab_7.md) | [PDF Bab 7](./LAPORAN-PDF/Laporan_PrakDevOps_Bab7_3126640006_NoorindriaMN.pdf) |
-| **8** | Ringkasan Materi: Enterprise Architecture, Transformasi Digital, Agile, & DevSecOps | — | [PDF Bab 8](./LAPORAN-PDF/Laporan_PrakDevOps_Bab8_3126640006_NoorindriaMN.pdf) |
+| **Report** | Ringkasan Materi: Enterprise Architecture, Transformasi Digital, Agile, & DevSecOps | — | [ReportDevOps.pdf](./LAPORAN-PDF/ReportDevOps.pdf) |
 
 ---
 
@@ -54,7 +54,7 @@ TUGAS-GITHUB/
     ├── Laporan_PrakDevOps_Bab5_3126640006_NoorindriaMN.pdf
     ├── Laporan_PrakDevOps_Bab6_3126640006_NoorindriaMN.pdf
     ├── Laporan_PrakDevOps_Bab7_3126640006_NoorindriaMN.pdf
-    └── Laporan_PrakDevOps_Bab8_3126640006_NoorindriaMN.pdf
+    └── ReportDevOps.pdf
 ```
 
 > Untuk melihat laporan lengkap beserta tangkapan layar (*screenshot*) hasil praktikum, silakan buka versi PDF di dalam direktori [`LAPORAN-PDF/`](./LAPORAN-PDF/).
